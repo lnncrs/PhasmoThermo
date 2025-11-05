@@ -1,3 +1,4 @@
+// #include <Arduino.h>
 // #include <SPI.h>
 // #include <Wire.h>
 // #include <SparkFunMLX90614.h> // Biblioeca do Sensor Infravermelho
@@ -18,7 +19,8 @@
 //     display.clearDisplay();         // Limpa o Display
 //     display.setCursor(0, 10);       // Posiciona o cursor
 //     display.setTextSize(2);         // Define tamanho da fonte
-//     display.println(" USINAINFO "); // Imprime ...
+
+//     display.println(" UFABC SDE "); // Imprime ...
 //     display.display();
 //     delay(2000);            // Aguarda 2 segundos
 //     display.clearDisplay(); // Limpa o Display
