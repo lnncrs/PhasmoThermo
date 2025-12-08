@@ -15,6 +15,49 @@ Lenin Cristi, Arthur Vieira, Gustavo Ramos, Leonardo Chan, Lucas Henrique
 
 **Abstract: A project for non-contact temperature measurement using Arduino technology and a laser sight.**
 
+## Passo a passo para executar o projeto (usando vscode)
+
+- Instale o vscode, o download pode ser obtido aqui: https://code.visualstudio.com
+
+- Instale a extensão PlatformIO IDE no vscode
+
+- Clone este repositório em sua máquina local
+
+- Para o funcionamento do projeto baixe as bibliotecas necessárias:
+
+  - Biblioteca SparkFunMLX90614.h
+  - Biblioteca Adafruit_GFX.h: DOWNLOAD AQUI.
+  - Biblioteca Adafruit_SSD1306.h: DOWNLOAD AQUI.
+
+- Os links para as bibliotecas estão na página de referência do projeto https://www.usinainfo.com.br/blog/termometro-infravermelho-com-arduino-nano-e-mira-laser
+
+- Descompacte as bibliotecas na pasta "lib" do projeto, cada biblioteca deve estar em uma pasta separada, dessa maneira:
+
+```bash
+/lib
+   /Adafruit_GFX_Library
+   /Adafruit_SSD1306
+   /SparkFun_MLX90614_Arduino_Library-master
+```
+
+- Abra o PlatformIO IDE no vscode e selecione o projeto clonado
+
+- Conecte o Arduino Nano na porta USB do computador
+
+- Clique em "Build" (ícone de check) para compilar o código
+
+- Clique em "Upload" (ícone de seta para a direita) para enviar o código para o Arduino Nano
+
+## Códigos de exemplo
+
+- O código principal do projeto está no arquivo `src/main.cpp`
+
+- O código de teste de conexão ao Arduino esta no arquivo `examples/blinkTest.cpp`
+
+- O código de teste de conexão do termometro e display está no arquivo `examples/scannerI2C.cpp`
+
+- O código de calibração está no arquivo `notebooks/calibration.ipynb` (necessita de um ambiente python com Jupyter Notebook para execução, veja o notebook para mais detalhes)
+
 ## Página do projeto
 
 https://gamma.app/docs/Termometro-Infravermelho-com-Arduino-Nano-e-Mira-Laser-40ktvpvlilvs7q5?mode=doc
@@ -57,12 +100,15 @@ Oferecer uma solução adaptável para múltiplos propósitos, desde o uso cotid
 ## Princípios de Funcionamento
 
 ### Detecção de IR
+
 O sensor MLX90614 mede a energia infravermelha emitida por objetos.
 
 ### Processamento Arduino
+
 O Arduino Nano converte o sinal do sensor em leituras de temperatura.
 
 ### Mire e Leia
+
 O laser auxilia a mira enquanto a temperatura é exibida no OLED.
 
 ## Referências
