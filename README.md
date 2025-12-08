@@ -7,8 +7,7 @@
 Universidade Federal do ABC - Bacharelado em Ciência e Tecnologia<br />
 Soluções e Desafios em Engenharia 2025/Q3
 
-Lenin Cristi, Gustavo, Arthur, Lucas Alves, ??? <br />
-{lenin.cristi,gustavo,arthur,lucas.alves,???}@aluno.ufabc.edu.br
+Lenin Cristi, Arthur Vieira, Gustavo Ramos, Leonardo Chan, Lucas Henrique
 
 ## Resumo
 
